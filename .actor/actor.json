@@ -1,0 +1,13 @@
+{
+    "actorSpecification": 1,
+    "name": "nuget-package-lookup",
+    "title": "NuGet (.NET) Package Lookup",
+    "description": "Look up latest version, total downloads, license, owners, and tags for any .NET NuGet package via the official NuGet search API.",
+    "version": "0.1",
+    "meta": {
+        "templateId": "custom-no-proxy"
+    },
+    "input": "./input_schema.json",
+    "output": "./output_schema.json",
+    "dockerfile": "../Dockerfile"
+}

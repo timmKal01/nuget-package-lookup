@@ -1,0 +1,16 @@
+{
+    "title": "NuGet Package Lookup Input",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "packageIds": {
+            "title": "Package IDs",
+            "type": "array",
+            "editor": "stringList",
+            "description": "One or more NuGet package IDs to look up, e.g. \"Newtonsoft.Json\", \"Serilog\", \"AutoMapper\".",
+            "prefill": ["Newtonsoft.Json"],
+            "default": ["Newtonsoft.Json"]
+        }
+    },
+    "required": []
+}
