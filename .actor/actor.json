@@ -1,7 +1,7 @@
 {
     "actorSpecification": 1,
     "name": "nuget-package-lookup",
-    "title": "NuGet (.NET) Package Lookup",
+    "title": "NuGet Package Lookup: .NET Versions & Downloads",
     "description": "Look up latest version, total downloads, license, owners, and tags for any .NET NuGet package via the official NuGet search API.",
     "version": "0.1",
     "meta": {
