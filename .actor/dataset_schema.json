@@ -1,0 +1,73 @@
+{
+    "actorSpecification": 1,
+    "fields": {},
+    "views": {
+        "overview": {
+            "title": "Overview",
+            "transformation": {
+                "fields": [
+                    "packageId",
+                    "found",
+                    "latestVersion",
+                    "description",
+                    "totalDownloads",
+                    "authors",
+                    "owners",
+                    "verified",
+                    "licenseUrl",
+                    "projectUrl",
+                    "tags"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "packageId": {
+                        "label": "Package ID",
+                        "format": "text"
+                    },
+                    "found": {
+                        "label": "Found",
+                        "format": "boolean"
+                    },
+                    "latestVersion": {
+                        "label": "Latest version",
+                        "format": "text"
+                    },
+                    "description": {
+                        "label": "Description",
+                        "format": "text"
+                    },
+                    "totalDownloads": {
+                        "label": "Total downloads",
+                        "format": "number"
+                    },
+                    "authors": {
+                        "label": "Authors",
+                        "format": "array"
+                    },
+                    "owners": {
+                        "label": "Owners",
+                        "format": "array"
+                    },
+                    "verified": {
+                        "label": "Verified",
+                        "format": "boolean"
+                    },
+                    "licenseUrl": {
+                        "label": "License URL",
+                        "format": "link"
+                    },
+                    "projectUrl": {
+                        "label": "Project URL",
+                        "format": "link"
+                    },
+                    "tags": {
+                        "label": "Tags",
+                        "format": "array"
+                    }
+                }
+            }
+        }
+    }
+}
