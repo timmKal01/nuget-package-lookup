@@ -59,6 +59,6 @@ package IDs are requested.
 
 ## Related products
 
-- [Packagist (PHP/Composer) Package Lookup](https://github.com/timmKal01/packagist-package-lookup)
-- [RubyGems Package Lookup](https://github.com/timmKal01/rubygems-package-lookup)
-- [Homebrew Package Lookup](https://github.com/timmKal01/homebrew-package-lookup)
+- [Packagist Lookup](https://apify.com/m_ctim/packagist-package-lookup)
+- [RubyGems Package Lookup](https://apify.com/m_ctim/rubygems-package-lookup)
+- [Homebrew Package Lookup](https://apify.com/m_ctim/homebrew-package-lookup)
